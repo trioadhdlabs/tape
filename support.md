@@ -24,7 +24,7 @@ The month it closes (its exit date). The same goes for weeks and years in Summar
 Not yet. Tape logs closed trades; add the trade when you exit.
 
 **Why don't I see weekends?**
-Weekends are hidden in the Day calendar by default. Turn on **Settings → Show weekends in Day** if you trade crypto or futures.
+Weekends are hidden in the Day calendar by default. Turn on **Settings → Show weekends in Day** if you trade crypto or futures. Choosing Sunday in **Week starts on** turns them on too. While they're hidden, any weekend entries still count in the totals, and the line under the total says how many ("3 on weekends").
 
 **How do I change the currency?**
 **Settings → Currency.** Amounts are shown in the currency you choose; Tape doesn't convert between currencies.
@@ -32,8 +32,8 @@ Weekends are hidden in the Day calendar by default. Turn on **Settings → Show 
 **Where is my data? Can I move it to a new phone?**
 On your device only. It moves with your device backup (iCloud Backup or a computer backup) or iPhone-to-iPhone transfer. You can also export everything with **Settings → Export as CSV**.
 
-**I turned on the lock and Face ID isn't working.**
-Tape falls back to your device passcode. If you can't unlock, make sure Face ID is set up in the Settings app.
+**I turned on the lock and Face ID or Touch ID isn't working.**
+Tape falls back to your device passcode (your Mac password on a Mac). If you can't unlock, make sure Face ID or Touch ID is set up in the Settings app (System Settings on a Mac).
 
 ## Privacy
 

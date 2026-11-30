@@ -47,7 +47,7 @@ permalink: /
   </div>
   <div class="feature">
     <h3>Private by design</h3>
-    <p>No account, no cloud, no ads. Face ID lock, hide amounts, export to CSV.</p>
+    <p>No account, no cloud, no ads. Face ID or Touch ID lock, hide amounts, export to CSV.</p>
   </div>
 </div>
 
