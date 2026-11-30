@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy
 
-**Tape: Trading Journal** · Last updated: 30 November 2026
+**Tape: Trading Journal** · made by ADHD Labs · Last updated: 1 December 2026
 
 Tape does not collect any data. Not about you, not about your trading, not about how you use the app.
 
@@ -37,4 +37,4 @@ If this policy ever changes, the new version will be posted here with a new date
 
 ## Contact
 
-trioadhdlabs@gmail.com
+ADHD Labs, trioadhdlabs@gmail.com

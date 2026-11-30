@@ -7,7 +7,7 @@ permalink: /support/
 
 ## Contact
 
-Questions, bugs or ideas: **trioadhdlabs@gmail.com**. Please include your device and iOS or macOS version.
+Questions, bugs or ideas: email ADHD Labs at **trioadhdlabs@gmail.com**. Please include your device and iOS or macOS version.
 
 ## Common questions
 
